@@ -40,4 +40,23 @@ De linktekst (en alternatieve tekst voor afbeeldingen, wanneer deze als links wo
 <img width="1470" alt="Screenshot 2024-10-15 at 22 19 22" src="https://github.com/user-attachments/assets/8ec08794-5801-4e3d-92a8-ad9eae7bd6ff">
 
 
+# Handmatige test
+
+
+
+## Navigatie test:
+
+De tabindex wordt zichtbaar na het 3x tabben, als layout heeft het een vierkante rozige kleur, het scrollt zelf naar beneden wanneer ik erop tab. Dit gebeurt allemaal in de homepage, daarna wordt het onzichtbaar en blijf je heel lang doorklikken tot je de tabindex weer zicht verschijnen. Als je op enter klikt na het tabben dan word je ergens naar de link verwezen en krijg je het product waar je op hebt geklikt te zien. Maar het is heel slecht toegankelijk.
+
+## Screen reader test:
+
+Ik heb mijn instellingen geopend, en de VoiceOver optie gebruikt bij het klikken op Open VoiceOver Training. Voor navigatie heb ik cntrl + option + right arrow gebruikt. Headings: ctrl + command +  H. Om te klikken gebruik ik ctrl + option + space. Stop voiceover = control. Volume is control +  option +  command arrow up / down
+
+
+ Je hebt een interactive elements test gedaan op een bestaande website en gedocumenteerd in de wiki
+ Je hebt een headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki
+
+
+
+
 
