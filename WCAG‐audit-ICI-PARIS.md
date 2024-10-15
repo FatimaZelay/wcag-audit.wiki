@@ -53,8 +53,29 @@ De tabindex wordt zichtbaar na het 3x tabben, als layout heeft het een vierkante
 Ik heb mijn instellingen geopend, en de VoiceOver optie gebruikt bij het klikken op Open VoiceOver Training. Voor navigatie heb ik cntrl + option + right arrow gebruikt. Headings: ctrl + command +  H. Om te klikken gebruik ik ctrl + option + space. Stop voiceover = control. Volume is control +  option +  command arrow up / down
 
 
- Je hebt een interactive elements test gedaan op een bestaande website en gedocumenteerd in de wiki
- Je hebt een headings and landmarks test gedaan op een bestaande website en gedocumenteerd in de wiki
+## Interactive elements:
+
+
+Deze elementen werken niet goed in de website.
+
+Kaarsen
+<h3>
+
+WINKELZOEKER
+<h5 class="search-bar__title">
+
+Wat gebeurd hier? 
+
+Deze code heeft geen logische structuur waardoor het niet functioneert.
+
+
+ 
+
+
+
+## Headings and landmarks:
+
+Axe Porgramma gebruikt voor color & contrast.
 
 
 
