@@ -37,4 +37,7 @@ Om ervoor te zorgen dat alle links beter toegankelijk zijn en goed functioneren 
 
 De linktekst (en alternatieve tekst voor afbeeldingen, wanneer deze als links worden gebruikt) die waarneembaar, uniek en focusbaar is, verbetert de navigatie-ervaring voor schermlezer-gebruikers.
 
+<img width="1470" alt="Screenshot 2024-10-15 at 22 19 22" src="https://github.com/user-attachments/assets/8ec08794-5801-4e3d-92a8-ad9eae7bd6ff">
+
+
 
