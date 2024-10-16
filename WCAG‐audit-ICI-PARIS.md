@@ -76,6 +76,7 @@ Deze code heeft geen logische structuur waardoor het niet functioneert.
 ## Headings and landmarks:
 
 Axe Porgramma gebruiken voor color & contrast.
+De kleuren sluiten goed uit met de website en er is een mooie contrast van vel roze en zwart/donker grijs kleur.
 
 
 
