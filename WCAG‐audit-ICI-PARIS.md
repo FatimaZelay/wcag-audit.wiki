@@ -75,7 +75,7 @@ Deze code heeft geen logische structuur waardoor het niet functioneert.
 
 ## Headings and landmarks:
 
-Axe Porgramma gebruikt voor color & contrast.
+Axe Porgramma gebruiken voor color & contrast.
 
 
 
