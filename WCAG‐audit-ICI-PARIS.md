@@ -8,7 +8,7 @@ button.searchbox__icon-mobile
 
 ### Wat gebeurt er hier?
 
-Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop", waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
+Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop" waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
 
 ### Hoe zou ik dit kunnen oplossen?
 
