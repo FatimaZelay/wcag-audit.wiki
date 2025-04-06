@@ -1,4 +1,4 @@
-Website: https://connect-your-tribe-squad-page-gnbi.onrender.com
+Website: https://the-web-is-for-everyone-interactive-k75h.onrender.com
 
 ## Lighthouse test
 
